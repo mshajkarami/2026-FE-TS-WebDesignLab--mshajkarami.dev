@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>راهنمای سبک شخصی | Personal Style Guide</title>
+    <meta name="description" content="سبک‌نامه شخصی (Personal Style Guide) - تمرین جلسه ۲ درس طراحی وب - محمدصالح حاج‌کرمی">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero" id="home">
+        <nav class="navbar" aria-label="منوی ناوبری راهنمای سبک">
+            <a class="logo" href="#home">STYLE<span>.GUIDE</span></a>
+            <a class="nav-link" href="#colors">رنگ‌ها</a>
+            <a class="nav-link" href="#typography">تایپوگرافی</a>
+            <a class="nav-link" href="#components">اجزا</a>
+            <a class="nav-link" href="#selectors-info">سلکتورها و واحدها</a>
+            <a class="nav-link" href="../session-01-html-basics/profile.html">پروفایل شخصی</a>
+        </nav>
+
+        <div class="hero-content">
+            <p class="eyebrow">PERSONAL STYLE GUIDE — SESSION 2</p>
+            <h1>طراحی منسجم، هویت و زیبایی در وب</h1>
+            <p class="hero-description">
+                راهنمای سبک‌نامه شخصی شامل پالت رنگی (HEX، RGB، RGBA)، سیستم تایپوگرافی، 
+                متغیرهای CSS، واحدهای ترکیبی و ۱۰ نوع سلکتور متنوع؛ طراحی شده کاملاً بر پایه 
+                مدل جعبه‌ای سنتی بدون استفاده از فلکس‌باکس یا گرید.
+            </p>
+            <p>
+                <a class="button button-primary" href="#colors">مشاهده پالت رنگ</a>
+                <a class="button button-outline" href="#selectors-info">بررسی سلکتورها</a>
+            </p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="section" id="colors">
+            <div class="section-heading">
+                <p class="eyebrow">01 / COLOR PALETTE</p>
+                <h2>پالت رنگی (Color System)</h2>
+                <p>نمایش فرمت‌های رنگی HEX (#F97316)، RGB و RGBA برای شفافیت بر اساس متغیرهای ریشه</p>
+            </div>
+
+            <div class="color-grid">
+                <article class="color-card">
+                    <div class="color-swatch color-primary"></div>
+                    <h3>رنگ اصلی (Primary)</h3>
+                    <p><small>فرمت HEX:</small></p>
+                    <code>#F97316</code>
+                </article>
+
+                <article class="color-card">
+                    <div class="color-swatch color-dark"></div>
+                    <h3>رنگ تیره (Dark)</h3>
+                    <p><small>فرمت RGB:</small></p>
+                    <code>rgb(23, 32, 51)</code>
+                </article>
+
+                <article class="color-card">
+                    <div class="color-swatch color-rgba"></div>
+                    <h3>شفافیت (Transparency)</h3>
+                    <p><small>فرمت RGBA:</small></p>
+                    <code>rgba(249, 115, 22, 0.35)</code>
+                </article>
+
+                <article class="color-card">
+                    <div class="color-swatch color-success"></div>
+                    <h3>موفقیت (Success)</h3>
+                    <p><small>فرمت HEX:</small></p>
+                    <code>#16A34A</code>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="typography">
+            <div class="section-heading">
+                <p class="eyebrow">02 / TYPOGRAPHY</p>
+                <h2>تایپوگرافی و سلسله‌مراتب متنی</h2>
+                <p>تنظیم اندازه‌ها با واحدهای rem و em برای خوانایی حداکثری محتوا</p>
+            </div>
+
+            <div class="type-panel">
+                <h1>عنوان سطح یک (Heading 1) - اندازه ۲.۴rem</h1>
+                <h2>عنوان سطح دو (Heading 2) - اندازه ۱.۷۵rem</h2>
+                <h3>عنوان سطح سه (Heading 3) - اندازه ۱.۲rem</h3>
+                <p>
+                    این یک پاراگراف نمونه برای آزمایش ضخامت، فاصله خطوط (line-height: 1.85) و 
+                    رنگ متن اصلی (#374151) است. متن‌ها به صورت خوانا و با جهت‌گیری استاندارد راست به چپ 
+                    تنظیم شده‌اند.
+                </p>
+                <p>
+                    نمونه کد اینلاین با فونت مونو و واحد نسبی em: 
+                    <code>var(--primary)</code> و <code>padding: 0.65em 1.35em</code>
+                </p>
+                <small>متن کمکی و پاورقی یادداشت‌ها (اندازه ۰.۸۵rem)</small>
+            </div>
+        </section>
+
+        <section class="section" id="components">
+            <div class="section-heading">
+                <p class="eyebrow">03 / UI COMPONENTS</p>
+                <h2>اجزای رابط کاربری (Components)</h2>
+                <p>دکمه‌ها با انیمیشن Transition، هاور نرم و فیلد ورودی با حالت Focus</p>
+            </div>
+
+            <div class="component-grid">
+                <article class="component-card">
+                    <h3>دکمه‌های تعاملی (Buttons)</h3>
+                    <p>دکمه‌های اصلی و ثانویه مجهز به انیمیشن نرم Transition روی رنگ و موقعیت فیزیکی:</p>
+                    <div class="button-group">
+                        <a href="#components" class="button button-primary">دکمه اصلی</a>
+                        <a href="#components" class="button button-outline">دکمه شفاف</a>
+                    </div>
+                </article>
+
+                <article class="component-card">
+                    <h3>فیلد ورودی با افکت Focus</h3>
+                    <p>با کلیک روی فیلد، سلکتور صفت <code>input[type="text"]:focus</code> فعال می‌شود:</p>
+                    <form action="#components" method="get">
+                        <label for="username">نام یا عنوان کاربری:</label>
+                        <input
+                            type="text"
+                            id="username"
+                            name="username"
+                            placeholder="برای مشاهده افکت Focus کلیک کنید..."
+                            required
+                        >
+                        <button class="button button-primary" type="submit">
+                            ثبت اطلاعات
+                        </button>
+                    </form>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="selectors-info">
+            <div class="section-heading">
+                <p class="eyebrow">04 / CSS SELECTORS & UNITS</p>
+                <h2>تحلیل ۱۰ نوع سلکتور و واحدهای CSS</h2>
+                <p>خلاصه پیاده‌سازی سلکتورها و واحدهای الزامی در فایل style.css</p>
+            </div>
+
+            <div class="selector-cards-grid">
+                <article class="selector-card">
+                    <h4>سلکتورهای پایه</h4>
+                    <ul>
+                        <li><strong>Type:</strong> <code>body</code>, <code>p</code>, <code>h1</code></li>
+                        <li><strong>Class:</strong> <code>.hero</code>, <code>.button</code></li>
+                        <li><strong>ID:</strong> <code>#home</code>, <code>#colors</code></li>
+                        <li><strong>Grouping:</strong> <code>h1, h2, h3, h4</code></li>
+                    </ul>
+                </article>
+
+                <article class="selector-card">
+                    <h4>سلکتورهای رابطه‌ای و صفت</h4>
+                    <ul>
+                        <li><strong>Descendant:</strong> <code>.hero .hero-description</code></li>
+                        <li><strong>Child (&gt;):</strong> <code>.section-heading &gt; h2</code></li>
+                        <li><strong>Attribute:</strong> <code>input[type="text"]</code></li>
+                        <li><strong>Universal:</strong> <code>*</code></li>
+                    </ul>
+                </article>
+
+                <article class="selector-card">
+                    <h4>شبه‌کلاس‌ها و واحدها</h4>
+                    <ul>
+                        <li><strong>:hover / :focus:</strong> دکمه‌ها و اینپوت فرم</li>
+                        <li><strong>::before / ::after:</strong> خط هدر و فلش دکمه</li>
+                        <li><strong>واحدها:</strong> <code>px</code>, <code>em</code>, <code>rem</code>, <code>%</code></li>
+                        <li><strong>متغیرها:</strong> <code>--primary: #F97316</code></li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p><strong>تکلیف جلسه دوم: Personal Style Guide</strong></p>
+        <p>طراح: <strong>محمدصالح حاج‌کرمی</strong> | دانشگاه شهید مهاجر اصفهان | رشته مهندسی کامپیوتر</p>
+        <p>© <time datetime="2026">2026</time> تمامی حقوق محفوظ است.</p>
+    </footer>
+
+</body>
+</html>

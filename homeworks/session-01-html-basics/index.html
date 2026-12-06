@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تکلیف شماره ۱ درس طراحی وب | محمدصالح حاج‌کرمی</title>
+    <meta name="description" content="فهرست و صفحه اصلی تمرین‌های جلسه اول درس طراحی وب (HTML پایه) - دانشگاه فنی و حرفه‌ای مهاجر اصفهان">
+</head>
+<body>
+
+    <header>
+        <h1>تکلیف شماره ۱: تمرینات عملی HTML پایه</h1>
+        <p><strong>درس:</strong> طراحی وب / مبانی اینترنت و وب | <strong>ارزش تمرین:</strong> ۰.۳۳ نمره</p>
+        <p><strong>دانشجو:</strong> محمدصالح حاج‌کرمی | <strong>دانشگاه:</strong> فنی و حرفه‌ای شهید مهاجر اصفهان</p>
+        <p><strong>رشته:</strong> مهندسی حرفه‌ای کامپیوتر نرم‌افزار</p>
+    </header>
+
+    <hr>
+
+    <section>
+        <figure>
+            <img src="saleh.jpg" alt="عکس پرسنلی محمدصالح حاج‌کرمی" width="180">
+            <figcaption>محمدصالح حاج‌کرمی - توسعه‌دهنده موبایل و فول‌استک</figcaption>
+        </figure>
+        <p>
+            سلام! این صفحه به عنوان پورتفولیو و درگاه دسترسی سریع به چهار تمرین عملی جلسه اول 
+            (مباحث تگ‌های ساختاری و معنایی HTML5، جدول‌ها، فرم‌ها و صفحات فرود) طراحی شده است.
+        </p>
+    </section>
+
+    <hr>
+
+    <main>
+        <section>
+            <h2>فهرست تمرین‌های انجام‌شده</h2>
+            
+            <ol>
+                <li>
+                    <h3>
+                        <a href="profile.html">تمرین ۱: صفحه پروفایل شخصی (Profile Page)</a>
+                        <small>— سطح: آسان</small>
+                    </h3>
+                    <p><strong>صورت مسئله:</strong> ساخت صفحه شخصی با عکس، نام، توضیح کوتاه، لیست مهارت‌ها (ul/li)، لینک به GitHub و LinkedIn و استفاده از حداقل ۵ تگ Semantic.</p>
+                    <p><strong>موارد پیاده‌سازی شده:</strong></p>
+                    <ul>
+                        <li>استفاده از تصویر واقعی <code>saleh.jpg</code> با تگ‌های معنایی <code>&lt;figure&gt;</code> و <code>&lt;figcaption&gt;</code></li>
+                        <li>معرفی بر اساس رزومه تخصصی (توسعه‌دهنده Kotlin، Compose Multiplatform و فول‌استک)</li>
+                        <li>دسته‌بندی مهارت‌های فنی در قالب لیست‌های <code>&lt;ul&gt;</code> و <code>&lt;li&gt;</code></li>
+                        <li>لینک معتبر به اکانت گیت‌هاب و لینکدین با ویژگی‌های <code>target="_blank"</code> و <code>rel="noopener noreferrer"</code></li>
+                        <li>استفاده از بیش از ۸ تگ معنایی (Semantic): <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;figure&gt;</code>, <code>&lt;figcaption&gt;</code>, <code>&lt;aside&gt;</code>, <code>&lt;footer&gt;</code>, <code>&lt;time&gt;</code>, <code>&lt;address&gt;</code></li>
+                        <li><strong>استایل جلسه ۲:</strong> متصل به <code>style.css</code> با سلکتورهای Type، Class، ID، Grouping، Descendant و افکت Hover با Transition روی لینک‌ها</li>
+                    </ul>
+                    <p>
+                        <a href="profile.html"><strong>&larr; مشاهده صفحه پروفایل شخصی استایل‌دهی شده</strong></a> | 
+                        <a href="../session-02-style-guide/index.html"><strong>مشاهده پروژه Personal Style Guide (جلسه ۲)</strong></a>
+                    </p>
+                </li>
+
+                <hr>
+
+                <li>
+                    <h3>
+                        <a href="contact.html">تمرین ۲: فرم تماس (Contact Form)</a>
+                        <small>— سطح: متوسط</small>
+                    </h3>
+                    <p><strong>صورت مسئله:</strong> فرم تماس با فیلدهای نام، ایمیل، موضوع (select)، پیام (textarea) و استفاده از تگ‌های label و انواع input صحیح.</p>
+                    <p><strong>موارد پیاده‌سازی شده:</strong></p>
+                    <ul>
+                        <li>تگ <code>&lt;label&gt;</code> متناظر برای تمامی فیلدها با اتریبیوت <code>for</code> هماهنگ با <code>id</code></li>
+                        <li>انواع مختلف ورودی متناسب: <code>input type="text"</code>, <code>input type="email"</code>, <code>input type="tel"</code>, <code>input type="radio"</code>, <code>input type="file"</code>, <code>input type="checkbox"</code></li>
+                        <li>فهرست کشویی <code>&lt;select&gt;</code> همراه با گروه‌بندی گزینه‌ها با <code>&lt;optgroup&gt;</code> مرتبط با پروژه‌های کاری و دانشگاهی</li>
+                        <li>کادر متن چندخطی <code>&lt;textarea&gt;</code> با تنظیم <code>rows</code>, <code>cols</code> و <code>minlength</code></li>
+                        <li>سازمان‌دهی فرم با <code>&lt;fieldset&gt;</code> و <code>&lt;legend&gt;</code> و دکمه‌های Submit و Reset</li>
+                    </ul>
+                    <p><a href="contact.html"><strong>&larr; مشاهده صفحه فرم تماس</strong></a></p>
+                </li>
+
+                <hr>
+
+                <li>
+                    <h3>
+                        <a href="schedule.html">تمرین ۳: جدول برنامه هفتگی (Weekly Schedule)</a>
+                        <small>— سطح: متوسط</small>
+                    </h3>
+                    <p><strong>صورت مسئله:</strong> جدول ۳×۷ برای روزهای هفته و فعالیت‌ها با استفاده از thead, tbody, th, td.</p>
+                    <p><strong>موارد پیاده‌سازی شده:</strong></p>
+                    <ul>
+                        <li>ساختار کامل جدول با ۷ روز هفته (شنبه تا جمعه) در سطرها و ۳ بازه زمانی فعالیت (صبح، بعدازظهر، عصر و شب)</li>
+                        <li>تطبیق دقیق و کامل با برگه رسمی انتخاب واحد دانشگاه مهاجر (کلاس‌های شبکه، الگوریتم، بازی‌سازی، وب، علم داده، مهندسی نرم‌افزار، سیستم‌عامل و...)</li>
+                        <li>استفاده دقیق از تگ‌های ساختاری: <code>&lt;table&gt;</code>, <code>&lt;caption&gt;</code>, <code>&lt;colgroup&gt;</code>, <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>, <code>&lt;tfoot&gt;</code></li>
+                        <li>رعایت استاندارد دسترسی‌پذیری و معنایی با <code>&lt;th scope="col"&gt;</code> و <code>&lt;th scope="row"&gt;</code></li>
+                    </ul>
+                    <p><a href="schedule.html"><strong>&larr; مشاهده جدول برنامه هفتگی</strong></a></p>
+                </li>
+
+                <hr>
+
+                <li>
+                    <h3>
+                        <a href="landing.html">تمرین ۴: صفحه فرود ساده (Landing Page)</a>
+                        <small>— سطح: چالش</small>
+                    </h3>
+                    <p><strong>صورت مسئله:</strong> صفحه فرود برای یک محصول فرضی با header/nav, hero, ویژگی‌ها، footer. فقط ساختار HTML (استایل در جلسه بعد).</p>
+                    <p><strong>موارد پیاده‌سازی شده:</strong></p>
+                    <ul>
+                        <li>طراحی صفحه فرود برای محصول هوشمند واقعی <strong>ExecuAi Workspace</strong> (پلتفرم چندسکویی مدیریت پروژه با هوش مصنوعی محلی)</li>
+                        <li>ساختار معنایی استاندارد: <code>&lt;header&gt;</code> همراه با <code>&lt;nav&gt;</code> و پیوندهای لنگری به بخش‌های مختلف</li>
+                        <li>بخش Hero با عنوان جذاب، شعار ارزش پیشنهادی، آمار کلیدی با <code>&lt;dl&gt;</code> و تصویر محصول با <code>&lt;figure&gt;</code></li>
+                        <li>بخش ویژگی‌های کلیدی محصول (Features) با استفاده از تگ‌های معنایی <code>&lt;article&gt;</code></li>
+                        <li>بخش‌های تکمیلی و حرفه‌ای: مراحل کارکرد با <code>&lt;ol&gt;</code>، جدول مقایسه تعرفه‌ها با <code>&lt;table&gt;</code>، نظرات مشتریان با <code>&lt;blockquote&gt;</code>، پرسش‌های متداول با <code>&lt;details&gt;</code> و <code>&lt;summary&gt;</code>، فرم ثبت‌نام سریع و فوتر جامع با <code>&lt;address&gt;</code></li>
+                        <li>پایبندی ۱۰۰٪ به شرط صورت مسئله: فقط HTML بدون استایل خارجی برای آماده‌سازی جلسات بعدی CSS</li>
+                    </ul>
+                    <p><a href="landing.html"><strong>&larr; مشاهده صفحه فرود (Landing Page)</strong></a></p>
+                </li>
+            </ol>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p><strong>تکلیف شماره ۱ - جلسه ۱ درس طراحی وب (HTML پایه)</strong></p>
+        <p>
+            ارتباط با دانشجو:
+            <a href="mailto:mshajkarami.dev@gmail.com">mshajkarami.dev@gmail.com</a> | 
+            <a href="https://github.com/mshajkarami" target="_blank" rel="noopener noreferrer">گیت‌هاب</a> | 
+            <a href="https://linkedin.com/in/mshajkarami" target="_blank" rel="noopener noreferrer">لینکدین</a>
+        </p>
+        <p>© <time datetime="2026">2026</time> محمدصالح حاج‌کرمی - دانشگاه فنی و حرفه‌ای مهاجر اصفهان</p>
+    </footer>
+
+</body>
+</html>

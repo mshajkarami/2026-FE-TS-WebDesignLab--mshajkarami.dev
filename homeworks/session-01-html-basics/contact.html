@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فرم تماس و همکاری | محمدصالح حاج‌کرمی</title>
+    <meta name="description" content="فرم تماس جهت ارسال پیام، پیشنهادات کاری، پروژه‌های فریلنسری و همکاری فنی با محمدصالح حاج‌کرمی">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="profile-card" aria-label="منوی ناوبری تکلیف ۱">
+        <p><strong>تکالیف درس طراحی وب:</strong></p>
+        <ul>
+            <li><a href="index.html">صفحه اصلی تکالیف</a></li>
+            <li><a href="profile.html">۱. پروفایل شخصی</a></li>
+            <li><a href="contact.html"><strong>۲. فرم تماس (صفحه فعلی)</strong></a></li>
+            <li><a href="schedule.html">۳. جدول برنامه هفتگی</a></li>
+            <li><a href="landing.html">۴. صفحه فرود (Landing)</a></li>
+        </ul>
+    </nav>
+
+    <header id="main-header">
+        <h1>فرم ارتباط و همکاری</h1>
+        <p>برای سفارش پروژه، مشاوره فنی در حوزه موبایل و هوش مصنوعی، یا پیام‌های عمومی فرم زیر را تکمیل نمایید.</p>
+    </header>
+
+    <main>
+
+        <section class="profile-card" aria-labelledby="form-title">
+            <h2 id="form-title">مشخصات و ارسال پیام</h2>
+
+            <form action="#" method="post" enctype="multipart/form-data">
+
+                <fieldset>
+                    <legend><strong>اطلاعات فردی و تماس</strong></legend>
+
+                    <p>
+                        <label for="full-name">نام و نام خانوادگی <mark>*</mark>:</label><br>
+                        <input 
+                            type="text" 
+                            id="full-name" 
+                            name="full_name" 
+                            placeholder="مثال: محمد احمدی" 
+                            autocomplete="name" 
+                            required 
+                            minlength="3" 
+                            maxlength="60"
+                            size="40"
+                        >
+                    </p>
+
+                    <p>
+                        <label for="email-address">آدرس پست الکترونیکی (ایمیل) <mark>*</mark>:</label><br>
+                        <input 
+                            type="email" 
+                            id="email-address" 
+                            name="email_address" 
+                            placeholder="example@domain.com" 
+                            autocomplete="email" 
+                            required 
+                            size="40"
+                        >
+                    </p>
+
+                    <p>
+                        <label for="phone-number">شماره تماس (اختیاری):</label><br>
+                        <input 
+                            type="tel" 
+                            id="phone-number" 
+                            name="phone_number" 
+                            placeholder="09123456789" 
+                            pattern="09[0-9]{9}" 
+                            autocomplete="tel" 
+                            size="40"
+                        >
+                        <br>
+                        <small>فرمت معتبر: ۱۱ رقم با شروع ۰۹</small>
+                    </p>
+
+                    <p>
+                        <label for="company-name">شرکت / سازمان یا دانشگاه (اختیاری):</label><br>
+                        <input 
+                            type="text" 
+                            id="company-name" 
+                            name="company_name" 
+                            placeholder="مثال: شرکت کسری / دانشگاه مهاجر" 
+                            size="40"
+                        >
+                    </p>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend><strong>موضوع و نوع درخواست</strong></legend>
+
+                    <p>
+                        <label for="subject-select">موضوع پیام <mark>*</mark>:</label><br>
+                        <select id="subject-select" name="subject" required>
+                            <option value="">-- لطفاً یک موضوع را انتخاب کنید --</option>
+                            <optgroup label="همکاری کاری و پروژه‌ای">
+                                <option value="mobile-project">سفارش پروژه موبایل (Kotlin / Compose Multiplatform)</option>
+                                <option value="fullstack-project">پروژه فول‌استک (Web / Ktor / Backend)</option>
+                                <option value="job-offer">پیشنهاد فرصت شغلی / همکاری تمام‌وقت یا پاره‌وقت</option>
+                            </optgroup>
+                            <optgroup label="مشاوره و آکادمیک">
+                                <option value="ai-consulting">مشاوره هوش مصنوعی روی دستگاه (On-Device AI & ML Kit)</option>
+                                <option value="university-inquiry">ارتباط تحصیلی و دانشگاهی (دانشگاه مهاجر)</option>
+                            </optgroup>
+                            <optgroup label="سایر">
+                                <option value="feedback">انتقاد یا پیشنهاد فنی</option>
+                                <option value="other">سایر موارد</option>
+                            </optgroup>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label>روش ترجیحی برای پاسخگویی:</label><br>
+                        <label>
+                            <input type="radio" name="preferred_contact" value="email" checked>
+                            ایمیل
+                        </label>
+                        &nbsp;&nbsp;
+                        <label>
+                            <input type="radio" name="preferred_contact" value="phone">
+                            تماس تلفنی
+                        </label>
+                        &nbsp;&nbsp;
+                        <label>
+                            <input type="radio" name="preferred_contact" value="telegram">
+                            پیام‌رسان تلگرام
+                        </label>
+                    </p>
+
+                    <p>
+                        <label for="attachment">پیوست فایل مستندات یا پروپوزال پروژه (اختیاری):</label><br>
+                        <input 
+                            type="file" 
+                            id="attachment" 
+                            name="project_file" 
+                            accept=".pdf,.zip,.doc,.docx"
+                        >
+                        <br>
+                        <small>فرمت‌های مجاز: PDF، ZIP یا Word (حداکثر ۱۰ مگابایت)</small>
+                    </p>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend><strong>متن پیام</strong></legend>
+
+                    <p>
+                        <label for="message-body">متن پیام یا شرح پروژه <mark>*</mark>:</label><br>
+                        <textarea 
+                            id="message-body" 
+                            name="message" 
+                            rows="8" 
+                            cols="50" 
+                            placeholder="لطفاً شرح کامل درخواست، ویژگی‌های پروژه، زمان‌بندی یا هر توضیح تکمیلی را با دقت بیان فرمایید..." 
+                            required 
+                            minlength="10"
+                        ></textarea>
+                    </p>
+
+                    <p>
+                        <label>
+                            <input type="checkbox" name="send_copy" value="yes" checked>
+                            یک نسخه از پیام برای ایمیل خودم نیز ارسال شود.
+                        </label>
+                    </p>
+
+                    <p>
+                        <label>
+                            <input type="checkbox" name="agree_terms" required>
+                            صحت اطلاعات وارد شده را تایید می‌کنم. <mark>*</mark>
+                        </label>
+                    </p>
+
+                </fieldset>
+
+                <br>
+
+                <div>
+                    <button type="submit"><strong>ارسال پیام</strong></button>
+                    &nbsp;&nbsp;
+                    <button type="reset">پاک کردن فرم</button>
+                </div>
+
+            </form>
+        </section>
+
+        <aside id="contact-info" class="profile-card">
+            <h2>اطلاعات تماس مستقیم</h2>
+            <address>
+                <p>در صورت نیاز به ارتباط فوری، می‌توانید از کانال‌های ارتباطی زیر نیز استفاده فرمایید:</p>
+                <ul>
+                    <li><strong>ایمیل کاری:</strong> <a href="mailto:mshajkarami.dev@gmail.com">mshajkarami.dev@gmail.com</a></li>
+                    <li><strong>اکانت تلگرام:</strong> <a href="https://t.me/mshajkarami" target="_blank" rel="noopener noreferrer">@mshajkarami</a></li>
+                    <li><strong>پروفایل لینکدین:</strong> <a href="https://linkedin.com/in/mshajkarami" target="_blank" rel="noopener noreferrer">linkedin.com/in/mshajkarami</a></li>
+                    <li><strong>موقعیت مکانی:</strong> ایران، اصفهان / تهران</li>
+                </ul>
+            </address>
+        </aside>
+
+    </main>
+
+    <footer>
+        <p>تکلیف شماره ۱ درس طراحی وب - تمرین ۲: فرم تماس</p>
+        <p>تهیه شده توسط: <strong>محمدصالح حاج‌کرمی</strong> | دانشگاه مهاجر اصفهان</p>
+        <p>کلیه حقوق محفوظ است © <time datetime="2026">2026</time></p>
+    </footer>
+
+</body>
+</html>
