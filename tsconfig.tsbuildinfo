@@ -1,1 +1,0 @@
-{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/footer.tsx","./src/components/icons.tsx","./src/components/overviewgrid.tsx","./src/components/topbar.tsx","./src/components/workspaceviewer.tsx","./src/data/homeworksregistry.ts","./src/domain/homework.ts","./src/hooks/uselabnavigation.ts"],"version":"5.7.3"}
