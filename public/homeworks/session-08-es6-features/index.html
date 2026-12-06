@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تمرینات جلسه ۸ — ES6+ Features | محمدصالح حاج‌کرمی</title>
+    <meta name="description" content="تمرینات عملی جلسه ۸ درس طراحی وب (ES6+ Features: Destructuring در توابع و دریافت داده از API با Async/Await) - محمدصالح حاج‌کرمی">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="page-header">
+        <div class="container">
+            <div class="header-badges">
+                <span class="pill pill-session">تمرین جلسه ۰۸</span>
+                <span class="pill pill-points">۰.۵ نمره کل</span>
+            </div>
+            <h1>تمرینات جلسه ۸ — <span dir="ltr">ES6+ Features</span></h1>
+            <p class="header-subtitle">۲ تمرین عملی — یکی در کلاس، یکی در منزل</p>
+            <div class="student-meta">
+                <span><strong>دانشجو:</strong> محمدصالح حاج‌کرمی</span>
+                <span class="meta-divider" aria-hidden="true">|</span>
+                <span><strong>دانشگاه:</strong> فنی و حرفه‌ای شهید مهاجر اصفهان</span>
+                <span class="meta-divider" aria-hidden="true">|</span>
+                <span><strong>رشته:</strong> مهندسی کامپیوتر</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container main-content">
+
+        <!-- تمرین ۱: Destructuring در توابع -->
+        <section class="exercise-card exercise-easy" id="exercise-1" aria-labelledby="ex1-title">
+            <div class="card-top-bar">
+                <div class="step-title-group">
+                    <span class="step-number" aria-hidden="true">۱</span>
+                    <h2 id="ex1-title"><span dir="ltr">Destructuring</span> در توابع</h2>
+                </div>
+                <div class="badge-group">
+                    <span class="badge badge-easy">
+                        <svg class="icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z" clip-rule="evenodd" />
+                        </svg>
+                        آسان
+                    </span>
+                    <span class="badge badge-class">تمرین کلاسی</span>
+                    <span class="badge badge-score">۰.۲ نمره</span>
+                </div>
+            </div>
+
+            <p class="exercise-prompt">
+                تابعی بنویسید که یک شیء کاربر را بگیرد و با <code>Destructuring</code> فیلدهای
+                <code>name</code>، <code>age</code>، <code>city</code> را استخراج کند. با
+                <code>Template Literal</code> یک معرفی بسازد: «سلام علی، ۲۵ ساله از تهران». تست با ۳ کاربر فرضی.
+            </p>
+
+            <div class="output-block">
+                <div class="section-label-row">
+                    <h3>خروجی تابع برای ۳ کاربر فرضی</h3>
+                    <span class="hint-text">نتایج در <code>console.log</code> مرورگر نیز چاپ شده‌اند</span>
+                </div>
+                <div id="users-intro-list" class="intro-cards-grid" aria-live="polite"></div>
+            </div>
+
+            <form id="custom-user-form" class="custom-user-form">
+                <h3>تست تعاملی با کاربر دلخواه</h3>
+                <div class="form-grid">
+                    <div class="form-field">
+                        <label for="input-name">نام (<code>name</code>)</label>
+                        <input type="text" id="input-name" name="name" placeholder="مثلاً: رضا" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="input-age">سن (<code>age</code>)</label>
+                        <input type="number" id="input-age" name="age" min="1" max="120" placeholder="مثلاً: 27" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="input-city">شهر (<code>city</code>)</label>
+                        <input type="text" id="input-city" name="city" placeholder="مثلاً: تبریز" required>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">
+                            اجرای تابع معرفی
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </section>
+
+        <!-- تمرین ۲: داده از API با Async/Await -->
+        <section class="exercise-card exercise-challenge" id="exercise-2" aria-labelledby="ex2-title">
+            <div class="card-top-bar">
+                <div class="step-title-group">
+                    <span class="step-number" aria-hidden="true">۲</span>
+                    <h2 id="ex2-title">داده از API با <span dir="ltr">Async/Await</span></h2>
+                </div>
+                <div class="badge-group">
+                    <span class="badge badge-challenge">
+                        <svg class="icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                            <path fill-rule="evenodd" d="M13.5 4.938a7 7 0 11-9.006 1.737c.202-.257.59-.218.793.039.278.352.594.672.943.954.332.269.786-.049.773-.476a5.977 5.977 0 01.572-2.759 6.026 6.026 0 012.486-2.665c.247-.14.55-.016.677.238A6.967 6.967 0 0013.5 4.938zM14 12a4 4 0 01-4 4c-1.913 0-3.52-1.398-3.91-3.182-.093-.429.44-.643.814-.413a4.043 4.043 0 001.601.564c.303.038.531-.24.51-.544a5.975 5.975 0 011.315-4.192.447.447 0 01.431-.16A4.001 4.001 0 0114 12z" clip-rule="evenodd" />
+                        </svg>
+                        چالش
+                    </span>
+                    <span class="badge badge-homework">تمرین منزل</span>
+                    <span class="badge badge-score">۰.۳ نمره</span>
+                </div>
+            </div>
+
+            <p class="exercise-prompt">
+                با <code>fetch</code>، داده از <code dir="ltr">https://jsonplaceholder.typicode.com/users</code> بگیرید.
+                با <code>Async/Await</code>، ۵ کاربر اول را در یک جدول HTML نمایش دهید. ستون‌ها: نام، ایمیل، شهر.
+                وضعیت <code>loading</code> («در حال بارگذاری...») و <code>error</code> را با <code>try/catch</code> مدیریت کنید.
+            </p>
+
+            <div class="api-toolbar">
+                <div class="endpoint-tag" dir="ltr">
+                    <span class="method-badge">GET</span>
+                    <code>https://jsonplaceholder.typicode.com/users</code>
+                </div>
+                <div class="toolbar-buttons">
+                    <button type="button" id="btn-reload" class="btn btn-primary">
+                        <svg class="icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                            <path fill-rule="evenodd" d="M15.312 11.424a5.5 5.5 0 01-9.201 2.466l-.312-.311h2.433a.75.75 0 000-1.5H3.989a.75.75 0 00-.75.75v4.242a.75.75 0 001.5 0v-2.43l.31.31a7 7 0 0011.712-3.138.75.75 0 00-1.449-.39zm1.23-3.723a.75.75 0 00.219-.53V2.929a.75.75 0 00-1.5 0V5.36l-.31-.31A7 7 0 003.239 8.188a.75.75 0 101.448.389A5.5 5.5 0 0113.89 6.11l.311.31h-2.432a.75.75 0 000 1.5h4.243a.75.75 0 00.53-.219z" clip-rule="evenodd" />
+                        </svg>
+                        دریافت مجدد داده‌ها
+                    </button>
+                    <button type="button" id="btn-simulate-error" class="btn btn-outline-danger">
+                        <svg class="icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                            <path fill-rule="evenodd" d="M8.485 2.495c.673-1.167 2.357-1.167 3.03 0l6.28 10.875c.673 1.167-.17 2.625-1.516 2.625H3.72c-1.347 0-2.189-1.458-1.515-2.625L8.485 2.495zM10 5a.75.75 0 01.75.75v3.5a.75.75 0 01-1.5 0v-3.5A.75.75 0 0110 5zm0 9a1 1 0 100-2 1 1 0 000 2z" clip-rule="evenodd" />
+                        </svg>
+                        شبیه‌سازی خطای شبکه (تست try/catch)
+                    </button>
+                </div>
+            </div>
+
+            <!-- وضعیت در حال بارگذاری -->
+            <div id="loading-state" class="status-box loading-box" role="status" aria-live="polite">
+                <span class="spinner" aria-hidden="true"></span>
+                <span>در حال بارگذاری...</span>
+            </div>
+
+            <!-- وضعیت خطا (مدیریت‌شده با try/catch) -->
+            <div id="error-state" class="status-box error-box" role="alert" hidden>
+                <div class="error-content">
+                    <strong>خطا در ارتباط با شبکه یا سرور:</strong>
+                    <p id="error-message"></p>
+                </div>
+                <button type="button" id="btn-retry" class="btn btn-danger">
+                    تلاش مجدد با آدرس صحیح
+                </button>
+            </div>
+
+            <!-- جدول HTML نمایش ۵ کاربر اول -->
+            <div id="table-wrapper" class="table-wrapper" hidden>
+                <table id="users-table" class="users-table" aria-label="جدول ۵ کاربر اول دریافت‌شده از API">
+                    <thead>
+                        <tr>
+                            <th scope="col">نام</th>
+                            <th scope="col">ایمیل</th>
+                            <th scope="col">شهر</th>
+                        </tr>
+                    </thead>
+                    <tbody id="users-table-body"></tbody>
+                </table>
+            </div>
+
+            <div class="note-banner">
+                <svg class="icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                    <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a.75.75 0 000 1.5h.253a.25.25 0 01.244.304l-.459 2.066A1.75 1.75 0 0010.747 15H11a.75.75 0 000-1.5h-.253a.25.25 0 01-.244-.304l.459-2.066A1.75 1.75 0 009.253 9H9z" clip-rule="evenodd" />
+                </svg>
+                <span>در تمرین ۲، خطاهای شبکه و وضعیت پاسخ HTTP درون بلوک <code>try/catch/finally</code> مدیریت شده‌اند.</span>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="page-footer">
+        <div class="container">
+            <p><strong>تکلیف جلسه ۸ درس طراحی وب — ویژگی‌های مدرن جاوااسکریپت (<span dir="ltr">ES6+ Features</span>)</strong></p>
+            <p>محمدصالح حاج‌کرمی | دانشگاه فنی و حرفه‌ای شهید مهاجر اصفهان</p>
+        </div>
+    </footer>
+
+</body>
+</html>
